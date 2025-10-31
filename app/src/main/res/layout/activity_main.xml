@@ -7,8 +7,8 @@
     <TextView
         android:id="@+id/tv_selection"
         android:layout_marginTop="30dp"
-        android:paddingTop="5dp"
-        android:paddingBottom="5dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
         android:paddingLeft="5dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

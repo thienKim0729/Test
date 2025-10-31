@@ -11,7 +11,7 @@ import androidx.appcompat.app.AppCompatActivity;
 public class MainActivity extends AppCompatActivity {
     ListView lvPerson;
     TextView tvSelection;
-    final String[] arr = {"Teo", "Ty", "Bin", "Bo"};
+    final String[] arr = {"Teo", "Ty"};
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
